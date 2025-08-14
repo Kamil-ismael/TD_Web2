@@ -31,7 +31,7 @@ async function writeCharacters(data) {
 
 
 // GET /characters
-app.get('/characters', async (req, res) => {
+app.get('/characters', async (_req, res) => {
   try {
     const data = await readCharacters();
     res.json(data.characters);
